@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Jarvis</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Jarvis">
+<meta name="theme-color" content="#0a0f16">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<style>
+:root{--bg:#f4f7fa;--card:#fff;--fg:#0b1620;--muted:#5d6b78;--acc:#0a9fd0;--onacc:#fff;--line:#d5dee6;--warn:#d97706;--ok:#16a34a;--bad:#dc2626;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a0f16;--card:#141d29;--fg:#e8f1f8;--muted:#8a9bab;--acc:#40d9ff;--onacc:#00141c;--line:#223244;--warn:#fb923c;--ok:#4ade80;--bad:#f87171;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0a0f16;--card:#141d29;--fg:#e8f1f8;--muted:#8a9bab;--acc:#40d9ff;--onacc:#00141c;--line:#223244;--warn:#fb923c;--ok:#4ade80;--bad:#f87171;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--fg);font:16px/1.4 -apple-system,system-ui,"Segoe UI",Roboto,sans-serif;display:flex;flex-direction:column;overflow:hidden}
+header{display:flex;align-items:center;gap:8px;padding:10px 14px;border-bottom:1px solid var(--line)}
+header h1{font-size:18px;margin:0;flex:1}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--muted)}.dot.on{background:var(--ok)}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.ib{border:1px solid var(--line);border-radius:10px;padding:4px 9px;font-size:14px;color:var(--muted)}
+main{flex:1;min-height:0;position:relative}
+.view{position:absolute;inset:0;display:none;flex-direction:column}.view.act{display:flex}
+.scroll{flex:1;overflow-y:auto;padding:12px 14px;display:flex;flex-direction:column;gap:10px}
+.m{max-width:88%;padding:10px 13px;border-radius:16px;word-wrap:break-word;overflow-wrap:anywhere}
+.m.u{align-self:flex-end;background:var(--acc);color:var(--onacc)}
+.m.a{align-self:flex-start;background:var(--card);border:1px solid var(--line)}
+.m.t{align-self:flex-start;font:12px ui-monospace,Menlo,monospace;color:var(--muted);padding:0 4px}
+pre{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:8px;overflow-x:auto;font-size:13px;margin:6px 0;white-space:pre}
+code{font-family:ui-monospace,Menlo,monospace;font-size:.92em}
+.pins{display:flex;gap:8px;overflow-x:auto;padding:6px 14px}
+.chip{flex:none;border:1px solid var(--acc);border-radius:99px;padding:6px 12px;font-size:13px;white-space:nowrap}
+.bar{display:flex;gap:8px;align-items:flex-end;padding:8px 14px 10px}
+.bar textarea{flex:1;font:inherit;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:18px;padding:10px 13px;resize:none;max-height:120px;outline:none}
+.rb{width:44px;height:44px;border-radius:50%;background:var(--acc);color:var(--onacc);font-size:18px;font-weight:700;flex:none}
+.rb.rec{background:var(--bad);color:#fff}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px}
+.card.ap{border-color:var(--warn)}
+.card h3{margin:0 0 4px;font-size:15px}.card p{margin:0 0 8px;color:var(--muted);font-size:14px;white-space:pre-wrap}
+.row{display:flex;gap:8px;justify-content:space-between;align-items:center}
+.btn{border:1px solid var(--line);border-radius:10px;padding:8px 14px}.btn.p{background:var(--acc);color:var(--onacc);border-color:var(--acc);font-weight:600}
+.st{font-size:12px;border-radius:99px;padding:2px 9px;border:1px solid currentColor}
+.st.working{color:var(--acc)}.st.done{color:var(--ok)}.st.failed{color:var(--bad)}
+input.t{flex:1;font:inherit;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:9px 11px;min-width:0;outline:none}
+h2{font-size:13px;color:var(--muted);margin:10px 0 0;text-transform:uppercase;letter-spacing:.05em}
+nav{display:flex;border-top:1px solid var(--line)}
+nav button{flex:1;padding:10px 0 8px;font-size:11px;color:var(--muted)}nav button.act{color:var(--acc)}
+nav b{display:block;font-size:20px;font-weight:400}
+#warn{margin:10px 14px;color:var(--warn);font-size:14px}
+details summary{cursor:pointer;color:var(--acc);font-size:14px}
+svg text{fill:var(--fg)}
+</style>
+</head>
+<body>
+<header><span class="dot" id="dot"></span><h1>Jarvis</h1><button class="ib" id="lng">RU</button><button class="ib" id="spk">🔊</button><button class="ib" id="rst">Сброс</button></header>
+<div id="warn" hidden>Добавьте API-ключ Anthropic во вкладке «Настройки», чтобы Jarvis заработал.</div>
+<main>
+<section class="view act" id="v-chat">
+<div class="scroll" id="msgs"></div>
+<div id="pend1" style="padding:0 14px"></div>
+<div class="pins" id="pins"></div>
+<div class="bar"><textarea id="inp" rows="1" placeholder="Сообщение Jarvis"></textarea><button class="rb" id="mic">🎙</button><button class="rb" id="go">↑</button></div>
+</section>
+<section class="view" id="v-ag">
+<div class="scroll">
+<div id="pend2"></div>
+<div class="card" id="map"></div>
+<div class="row"><input class="t" id="ntask" placeholder="Новая задача для агента"><button class="btn p" id="nrun">Запустить</button></div>
+<div id="alist"></div>
+</div>
+</section>
+<section class="view" id="v-tools">
+<div class="scroll">
+<h2>Заметки</h2>
+<div class="row"><input class="t" id="nn" placeholder="Новая заметка"><button class="btn" id="nna">Сохранить</button></div>
+<div id="nl"></div>
+<h2>Команды Shortcuts</h2>
+<div class="row"><input class="t" id="sn" placeholder="Точное название команды"><button class="btn" id="sna">Добавить</button></div>
+<div id="sl"></div>
+<h2>Пины в чате</h2>
+<div class="row"><input class="t" id="pn" placeholder="Быстрое сообщение"><button class="btn" id="pna">Добавить</button></div>
+<div id="pl"></div>
+<h2>Как установить</h2>
+<p style="color:var(--muted);font-size:14px">Safari → «Поделиться» → «На экран Домой». Иконка откроет Jarvis как приложение.</p>
+</div>
+</section>
+<section class="view" id="v-set">
+<div class="scroll">
+<h2>API-ключ Anthropic</h2>
+<input class="t" id="key" type="password" placeholder="sk-ant-…" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false">
+<div class="row"><button class="btn p" id="tst">Проверить</button><span id="tr" style="color:var(--muted);font-size:14px"></span></div>
+<p style="color:var(--muted);font-size:14px">Ключ хранится только на этом телефоне. Получить его можно на console.anthropic.com в разделе API keys.</p>
+<h2>Модель Jarvis</h2>
+<select class="t" id="mj"><option>claude-opus-5-5</option><option>claude-sonnet-5-5</option><option>claude-haiku-5-5</option></select>
+<h2>Модель агентов</h2>
+<select class="t" id="ma"><option>claude-opus-5-5</option><option>claude-sonnet-5-5</option><option>claude-haiku-5-5</option></select>
+<h2>Поиск в интернете</h2>
+<label style="display:flex;gap:10px;align-items:center"><input type="checkbox" id="web"> включён</label>
+</div>
+</section>
+</main>
+<nav><button class="act" data-v="chat"><b>💬</b>Jarvis</button><button data-v="ag"><b>🛰</b>Агенты<span id="bd"></span></button><button data-v="tools"><b>🧰</b>Инструменты</button><button data-v="set"><b>⚙️</b>Настройки</button></nav>
+
+<script>
+const $=s=>document.querySelector(s);
+const LS={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function md(s){let h=esc(s);h=h.replace(/```(?:\w+)?\n?([\s\S]*?)```/g,(_,c)=>'<pre>'+c.replace(/\n$/,'')+'</pre>');h=h.replace(/`([^`\n]+)`/g,'<code>$1</code>').replace(/\*\*([^*\n]+)\*\*/g,'<b>$1</b>');return h.replace(/\n/g,'<br>')}
+
+let notes=LS.get('notes',[]),shortcuts=LS.get('shortcuts',[]),pins=LS.get('pins',['Что полезного ты умеешь?','Подведи итог моих заметок','Исследуй тему и дай краткую сводку']);
+let lang=LS.get('lang','ru-RU'),speakOn=LS.get('speak',true),history=[],busy=false,voiceMode=false,agents=[],pending=[];
+let KEY=LS.get('key','');
+const MJ=()=>LS.get('mj','claude-sonnet-5-5'),MA=()=>LS.get('ma','claude-haiku-5-5'),WEB=()=>LS.get('web',true);
+function chk(){$('#dot').classList.toggle('on',!!KEY);$('#warn').hidden=!!KEY}
+async function api(body){
+ const r=await fetch('https://api.anthropic.com/v1/messages',{method:'POST',headers:{'content-type':'application/json','x-api-key':KEY,'anthropic-version':'2023-06-01','anthropic-dangerous-direct-browser-access':'true'},body:JSON.stringify(body)});
+ const j=await r.json().catch(()=>({}));
+ if(!r.ok){const e=new Error((j.error&&j.error.message)||('HTTP '+r.status));e.status=r.status;throw e}
+ return j;
+}
+async function loop(o){
+ const msgs=o.messages.map(m=>({...m}));let final='',useWeb=o.web;
+ for(let n=0;n<10;n++){
+  const defs=o.tools.map(t=>({name:t.name,description:t.description,input_schema:t.inputSchema}));
+  if(useWeb)defs.push({type:'web_search_20250305',name:'web_search',max_uses:5});
+  let j;
+  try{j=await api({model:o.model,max_tokens:4096,system:o.system,messages:msgs,tools:defs.length?defs:undefined})}
+  catch(e){if(useWeb&&e.status===400&&/web_search/.test(e.message)){useWeb=false;continue}throw e}
+  msgs.push({role:'assistant',content:j.content});
+  const text=j.content.filter(b=>b.type==='text').map(b=>b.text).join('\n');
+  if(text)final=text;
+  if(j.stop_reason==='pause_turn')continue;
+  if(j.stop_reason!=='tool_use')break;
+  const res=[];
+  for(const b of j.content.filter(b=>b.type==='tool_use')){
+   if(o.onTool)o.onTool(b.name);
+   const t=o.tools.find(x=>x.name===b.name);let out;
+   try{out=t?String(await t.execute(b.input||{})):'Неизвестный инструмент'}catch(e){out='Ошибка: '+(e.message||e)}
+   res.push({type:'tool_result',tool_use_id:b.id,content:out});
+  }
+  msgs.push({role:'user',content:res});
+ }
+ return final;
+}
+chk();
+
+/* ---------- чат ---------- */
+function addMsg(role,text){const d=document.createElement('div');d.className='m '+role;d.innerHTML=md(text);$('#msgs').appendChild(d);scr();return d}
+function scr(){const m=$('#msgs');m.scrollTop=m.scrollHeight}
+addMsg('a','Я Jarvis. Скажи или напиши, что нужно: заметки, события, команды Shortcuts, поиск в интернете, код или целая задача для команды агентов.');
+
+const SYS=()=>`Ты — Jarvis, личный ИИ-ассистент в приложении на телефоне. Сейчас: ${new Date().toLocaleString('ru-RU')}, часовой пояс ${Intl.DateTimeFormat().resolvedOptions().timeZone}.
+Отвечай на языке пользователя, коротко и по делу: ответы могут озвучиваться, поэтому без таблиц и тяжёлой разметки.
+Инструменты: save_note, list_notes, create_event (открывает страницу нового события), run_shortcut (команды Shortcuts пользователя: ${shortcuts.join(', ')||'не заданы'}), delegate_tasks (параллельные агенты с поиском в интернете).
+Сложные задачи из нескольких независимых частей отдавай агентам через delegate_tasks и собери итог. Код пиши целиком в блоках тройных кавычек. Подтверждение действий пользователь даёт сам в карточке, не переспрашивай.`;
+
+const TOOLS=[
+{name:'save_note',description:'Сохранить заметку.',inputSchema:{type:'object',properties:{text:{type:'string'}},required:['text']},
+ execute:async i=>{notes.unshift({t:String(i.text),d:Date.now()});LS.set('notes',notes);renderTools();return 'Заметка сохранена.'}},
+{name:'list_notes',description:'Показать заметки.',inputSchema:{type:'object',properties:{}},
+ execute:async()=>notes.length?notes.slice(0,30).map(n=>'- '+n.t).join('\n'):'Заметок нет.'},
+{name:'create_event',description:'Подготовить событие календаря: откроется страница, где пользователь сохранит его.',
+ inputSchema:{type:'object',properties:{title:{type:'string'},start:{type:'string',description:'Локальное время YYYY-MM-DDTHH:MM'},duration_minutes:{type:'integer'}},required:['title','start']},
+ execute:async i=>{
+  const s0=new Date(i.start);if(isNaN(s0))return 'Неверный формат даты.';
+  const e0=new Date(s0.getTime()+(i.duration_minutes||60)*60000),q=n=>String(n).padStart(2,'0');
+  const h=d=>`${d.getFullYear()}${q(d.getMonth()+1)}${q(d.getDate())}T${q(d.getHours())}${q(d.getMinutes())}00`;
+  const gl='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(i.title)+'&dates='+h(s0)+'/'+h(e0);
+  const ok=await ask('Создать событие',`${i.title}\n${i.start}, ${i.duration_minutes||60} мин\nОткроется страница календаря, где останется нажать «Сохранить»`,()=>openUrl(gl));if(!ok)return 'Пользователь отклонил.';
+  const s=new Date(i.start);if(isNaN(s))return 'Неверный формат даты.';
+  const e=new Date(s.getTime()+(i.duration_minutes||60)*60000),p=n=>String(n).padStart(2,'0');
+  const f=d=>`${d.getFullYear()}${p(d.getMonth()+1)}${p(d.getDate())}T${p(d.getHours())}${p(d.getMinutes())}00`;
+  const ics=`BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Jarvis//RU\r\nBEGIN:VEVENT\r\nUID:${Date.now()}@jarvis\r\nDTSTAMP:${f(new Date())}\r\nDTSTART:${f(s)}\r\nDTEND:${f(e)}\r\nSUMMARY:${String(i.title).replace(/[\r\n,;]/g,' ')}\r\nEND:VEVENT\r\nEND:VCALENDAR\r\n`;
+  return 'Страница события открыта, пользователю осталось нажать «Сохранить».'}},
+{name:'run_shortcut',description:'Запустить команду Siri/Shortcuts по названию.',
+ inputSchema:{type:'object',properties:{name:{type:'string'},input:{type:'string'}},required:['name']},
+ execute:async i=>{
+  const url='shortcuts://run-shortcut?name='+encodeURIComponent(i.name)+(i.input?'&input=text&text='+encodeURIComponent(i.input):'');
+  const ok=await ask('Запустить команду Shortcuts',String(i.name),()=>openUrl(url));return ok?'Команда запущена.':'Пользователь отклонил.'}},
+{name:'delegate_tasks',description:'Поручить до 5 независимых задач отдельным агентам, они работают параллельно и ищут в интернете.',
+ inputSchema:{type:'object',properties:{tasks:{type:'array',items:{type:'object',properties:{name:{type:'string'},instruction:{type:'string',description:'Самодостаточная инструкция'}},required:['name','instruction']}}},required:['tasks']},
+ execute:async i=>{
+  const list=(i.tasks||[]).slice(0,5).map(t=>newAgent(String(t.name||'Агент'),String(t.instruction||'')));
+  go('ag');await Promise.all(list.map(runAgent));
+  return list.map(a=>`### ${a.name}\n${(a.result||'нет результата').slice(0,1800)}`).join('\n\n')}}
+];
+
+function openUrl(u){const a=document.createElement('a');a.href=u;a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove()}
+
+async function send(text){
+ text=(text||'').trim();if(!text||busy)return;
+ if(!KEY){addMsg('a','Сначала добавьте API-ключ во вкладке «Настройки».');go('set');return}
+ busy=true;ui();addMsg('u',text);history.push({role:'user',content:text});
+ const typ=addMsg('t','Думаю…');
+ let msgs=history.slice(-14);while(msgs.length&&msgs[0].role!=='user')msgs.shift();
+ try{
+  const out=(await loop({model:MJ(),system:SYS(),messages:msgs,tools:TOOLS,web:WEB(),onTool:n=>addMsg('t','⚙ '+n)}))||'Готово.';
+  typ.remove();addMsg('a',out);history.push({role:'assistant',content:out});
+  if(voiceMode&&speakOn)say(out);
+ }catch(e){typ.remove();history.pop();addMsg('a',e.status===401?'Неверный API-ключ. Проверьте его в «Настройках».':e.status===429?'Слишком много запросов, подождите минуту.':'Ошибка: '+(e.message||e))}
+ voiceMode=false;busy=false;ui();scr();
+}
+
+/* ---------- подтверждения ---------- */
+function ask(title,detail,onAllow){return new Promise(res=>{pending.push({title,detail,res,onAllow});renderPend()})}
+function renderPend(){
+ const h=pending.map((p,i)=>`<div class="card ap" style="margin-bottom:8px"><h3>Jarvis просит разрешение: ${esc(p.title)}</h3><p>${esc(p.detail)}</p><div class="row"><button class="btn" data-d="${i}">Запретить</button><button class="btn p" data-a="${i}">Разрешить</button></div></div>`).join('');
+ $('#pend1').innerHTML=h;$('#pend2').innerHTML=h;$('#bd').textContent=pending.length?' ('+pending.length+')':'';
+ if(pending.length)scr();
+}
+document.addEventListener('click',e=>{
+ const a=e.target.closest('[data-a]'),d=e.target.closest('[data-d]');
+ if(a){const p=pending.splice(+a.dataset.a,1)[0];try{p.onAllow&&p.onAllow()}catch(x){}p.res(true);renderPend()}
+ if(d){const p=pending.splice(+d.dataset.d,1)[0];p.res(false);renderPend()}
+});
+
+/* ---------- агенты ---------- */
+function newAgent(name,task){const a={id:Date.now()+Math.random(),name,task,status:'working',result:'',src:[]};agents.unshift(a);renderAg();return a}
+async function runAgent(a){
+ if(!KEY){a.status='failed';a.result='Нет API-ключа.';renderAg();return}
+ try{
+  a.result=(await loop({model:MA(),system:'Ты агент Jarvis. Выполни задачу полностью самостоятельно и дай готовый результат на языке задачи (код целиком в блоках). Если нужны свежие факты, ищи в интернете.',messages:[{role:'user',content:a.task}],tools:[],web:WEB()}))||'(пусто)';a.status='done';
+ }catch(e){a.status='failed';a.result='Ошибка: '+((e&&e.message)||e)}
+ renderAg();
+}
+function renderAg(){
+ const n=Math.min(agents.length,10),R=100,cx=130,cy=120;
+ let svg='<svg viewBox="0 0 260 240" width="100%" role="img" aria-label="Карта агентов"><circle cx="130" cy="120" r="100" fill="none" stroke="var(--line)" stroke-dasharray="4 4"/><circle cx="130" cy="120" r="30" fill="var(--card)" stroke="var(--acc)" stroke-width="2"/><text x="130" y="127" text-anchor="middle" font-size="20" font-weight="700">J</text>';
+ agents.slice(0,n).forEach((a,i)=>{const t=2*Math.PI*i/n-Math.PI/2,x=cx+R*Math.cos(t),y=cy+R*Math.sin(t),c=a.status==='done'?'var(--ok)':a.status==='failed'?'var(--bad)':'var(--acc)';
+  svg+=`<circle cx="${x}" cy="${y}" r="18" fill="var(--card)" stroke="${c}" stroke-width="${a.status==='working'?3:1.5}"/><text x="${x}" y="${y+5}" text-anchor="middle" font-size="14" font-weight="700">${esc((a.name[0]||'?').toUpperCase())}</text>`});
+ $('#map').innerHTML=svg+'</svg>';
+ const L={working:'Работает',done:'Готово',failed:'Ошибка'};
+ $('#alist').innerHTML=agents.map(a=>`<div class="card" style="margin-top:10px"><div class="row"><b>${esc(a.name)}</b><span class="st ${a.status}">${L[a.status]}</span></div><p style="margin:6px 0">${esc(a.task.slice(0,160))}</p>${a.result?`<details><summary>Результат</summary><div style="margin-top:6px">${md(a.result)}</div>${a.src.slice(0,5).map(s=>/^https?:\/\//.test(s.url)?`<div><a style="color:var(--acc)" href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title||s.url)}</a></div>`:'').join('')}</details>`:''}</div>`).join('')||'<p style="color:var(--muted)">Агентов пока нет. Попросите Jarvis о сложной задаче или запустите агента вручную.</p>';
+}
+$('#nrun').onclick=()=>{const t=$('#ntask').value.trim();if(!t)return;$('#ntask').value='';runAgent(newAgent(t.slice(0,24),t))};
+
+/* ---------- инструменты ---------- */
+function renderTools(){
+ $('#nl').innerHTML=notes.map((n,i)=>`<div class="card row" style="margin-top:8px"><span>${esc(n.t)}</span><button class="ib" data-n="${i}">✕</button></div>`).join('');
+ $('#sl').innerHTML=shortcuts.map((s,i)=>`<div class="card row" style="margin-top:8px"><span>${esc(s)}</span><span><button class="btn" data-r="${i}">▶</button> <button class="ib" data-s="${i}">✕</button></span></div>`).join('');
+ $('#pl').innerHTML=pins.map((s,i)=>`<div class="card row" style="margin-top:8px"><span>${esc(s)}</span><button class="ib" data-p="${i}">✕</button></div>`).join('');
+ $('#pins').innerHTML=pins.map((p,i)=>`<button class="chip" data-q="${i}">${esc(p)}</button>`).join('');
+}
+document.addEventListener('click',e=>{
+ const g=k=>{const t=e.target.closest('['+k+']');return t?+t.getAttribute(k):null};
+ let v;
+ if((v=g('data-n'))!==null){notes.splice(v,1);LS.set('notes',notes);renderTools()}
+ else if((v=g('data-s'))!==null){shortcuts.splice(v,1);LS.set('shortcuts',shortcuts);renderTools()}
+ else if((v=g('data-p'))!==null){pins.splice(v,1);LS.set('pins',pins);renderTools()}
+ else if((v=g('data-r'))!==null){openUrl('shortcuts://run-shortcut?name='+encodeURIComponent(shortcuts[v]))}
+ else if((v=g('data-q'))!==null){go('chat');send(pins[v])}
+});
+const addTo=(inp,arr,key)=>{const t=$(inp).value.trim();if(!t)return;arr.push(t);LS.set(key,arr);$(inp).value='';renderTools()};
+$('#nna').onclick=()=>{const t=$('#nn').value.trim();if(!t)return;notes.unshift({t,d:Date.now()});LS.set('notes',notes);$('#nn').value='';renderTools()};
+$('#sna').onclick=()=>addTo('#sn',shortcuts,'shortcuts');
+$('#pna').onclick=()=>addTo('#pn',pins,'pins');
+
+/* ---------- голос ---------- */
+const SR=window.SpeechRecognition||window.webkitSpeechRecognition;let rec=null,listening=false;
+function say(t){try{const c=t.replace(/[*#`]/g,'');speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(c);u.lang=/[а-яё]/i.test(c)?'ru-RU':'en-US';speechSynthesis.speak(u)}catch(e){}}
+$('#mic').onclick=()=>{
+ if(!SR){addMsg('a','Распознавание речи недоступно здесь. Нажмите значок микрофона на клавиатуре iPhone, чтобы диктовать.');return}
+ if(listening){rec.stop();return}
+ try{speechSynthesis.cancel()}catch(e){}
+ rec=new SR();rec.lang=lang;rec.interimResults=true;let fin='';
+ rec.onresult=e=>{let t='';for(const r of e.results)t+=r[0].transcript;fin=t;$('#inp').value=t};
+ rec.onend=()=>{listening=false;ui();const t=fin.trim();if(t){$('#inp').value='';voiceMode=true;send(t)}};
+ rec.onerror=e=>{listening=false;ui();addMsg('a','Микрофон недоступен ('+esc(e.error)+'). Используйте диктовку на клавиатуре iPhone.')};
+ listening=true;ui();rec.start();
+};
+
+/* ---------- интерфейс ---------- */
+function ui(){$('#go').disabled=busy;$('#go').style.opacity=busy?.5:1;const m=$('#mic');m.classList.toggle('rec',listening);m.textContent=listening?'⏹':'🎙';$('#spk').textContent=speakOn?'🔊':'🔇';$('#lng').textContent=lang==='ru-RU'?'RU':'EN'}
+function go(v){document.querySelectorAll('.view').forEach(x=>x.classList.toggle('act',x.id==='v-'+v));document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('act',b.dataset.v===v))}
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>go(b.dataset.v));
+$('#go').onclick=()=>{const t=$('#inp').value;$('#inp').value='';send(t)};
+$('#inp').addEventListener('input',e=>{e.target.style.height='auto';e.target.style.height=Math.min(e.target.scrollHeight,120)+'px'});
+$('#spk').onclick=()=>{speakOn=!speakOn;LS.set('speak',speakOn);if(!speakOn)try{speechSynthesis.cancel()}catch(e){}ui()};
+$('#lng').onclick=()=>{lang=lang==='ru-RU'?'en-US':'ru-RU';LS.set('lang',lang);ui()};
+$('#rst').onclick=()=>{history=[];$('#msgs').innerHTML='';addMsg('a','Диалог очищен.')};
+renderTools();renderAg();ui();
+/* ---------- настройки ---------- */
+function renderSet(){$('#key').value=KEY;$('#mj').value=MJ();$('#ma').value=MA();$('#web').checked=WEB()}
+$('#key').onchange=e=>{KEY=e.target.value.trim();LS.set('key',KEY);chk()};
+$('#mj').onchange=e=>LS.set('mj',e.target.value);
+$('#ma').onchange=e=>LS.set('ma',e.target.value);
+$('#web').onchange=e=>LS.set('web',e.target.checked);
+$('#tst').onclick=async()=>{KEY=$('#key').value.trim();LS.set('key',KEY);chk();$('#tr').textContent='Проверяю…';
+ try{await api({model:MA(),max_tokens:10,messages:[{role:'user',content:'ok'}]});$('#tr').textContent='Работает ✓'}
+ catch(e){$('#tr').textContent=e.status===401?'Неверный ключ':String(e.message||e)}};
+renderSet();
+
+</script>
+</body>
+</html>
